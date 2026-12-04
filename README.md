@@ -1,2 +1,2 @@
-# AGU-26
-Poster presentation
+# AGU 2026 interactive poster
+Upload the CONTENTS of this folder to the repository root, not the enclosing folder. Replace index.html, style.css, script.js and images. Delete old poster.pdf and old full-poster image if present; also remove any previous nested website folder if no longer needed. GitHub Pages: main / (root). No PDF or download controls are included. Public web images can still be saved; previous public commits may retain old files. Figure toggles display original poster crops, not raw data plots.
